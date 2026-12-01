@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="Allteck Group — From strategy to execution">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#060d1f"/><stop offset="1" stop-color="#0f2350"/></linearGradient>
+<linearGradient id="ln" x1="0" x2="1"><stop offset="0" stop-color="#1f6bff" stop-opacity="0"/><stop offset=".5" stop-color="#6fa2ff"/><stop offset="1" stop-color="#1f6bff" stop-opacity="0"/></linearGradient>
+<style>
+.t{font:700 54px 'Segoe UI',Helvetica,Arial,sans-serif;fill:#e8eefb;letter-spacing:6px}
+.s{font:400 22px 'Segoe UI',Helvetica,Arial,sans-serif;fill:#a9b6d0;letter-spacing:2px}
+.k{font:600 14px 'Segoe UI',Helvetica,Arial,sans-serif;fill:#6fa2ff;letter-spacing:4px}
+.f{opacity:0;animation:fi 1.2s ease-out forwards}
+.d1{animation-delay:.3s}.d2{animation-delay:.9s}.d3{animation-delay:1.5s}
+@keyframes fi{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+.sw{animation:sw 4s linear infinite}
+@keyframes sw{from{transform:translateX(-1200px)}to{transform:translateX(1200px)}}
+.p{animation:pu 3s ease-in-out infinite}
+@keyframes pu{0%,100%{opacity:.25}50%{opacity:1}}
+@media (prefers-reduced-motion:reduce){.f,.sw,.p{animation:none;opacity:1}}
+</style>
+</defs>
+<rect width="1200" height="300" fill="url(#bg)"/>
+<g stroke="#1d2b4a" stroke-width="1">
+<path d="M0 60H1200M0 120H1200M0 180H1200M0 240H1200"/>
+<path d="M150 0V300M300 0V300M450 0V300M600 0V300M750 0V300M900 0V300M1050 0V300"/>
+</g>
+<g fill="#6fa2ff">
+<circle class="p" cx="150" cy="60" r="3"/><circle class="p" cx="1050" cy="240" r="3" style="animation-delay:1s"/>
+<circle class="p" cx="900" cy="60" r="3" style="animation-delay:2s"/><circle class="p" cx="300" cy="240" r="3" style="animation-delay:1.5s"/>
+</g>
+<rect class="sw" x="0" y="268" width="600" height="2" fill="url(#ln)"/>
+<text class="k f d1" x="600" y="92" text-anchor="middle">TECHNOLOGY · AUTOMATION · AI · AUDIT · OPERATIONS</text>
+<text class="t f d2" x="600" y="165" text-anchor="middle">ALLTECK GROUP</text>
+<text class="s f d3" x="600" y="210" text-anchor="middle">From strategy to execution  ·  Da estratégia à execução</text>
+</svg>
