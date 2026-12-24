@@ -21,8 +21,6 @@ O **Allteck Group** transforma estratégia em execução: infraestrutura de TI, 
 | Project | What it is |
 |---|---|
 | [**Allteck Group**](https://allteck-infra.github.io/) | Bilingual site (EN/PT), free operations self-check, works offline |
-| [**ALLtekCar**](https://allteck-infra.github.io/alltekcar/) | Exclusive vehicles · buy, sell & consulting · Rio de Janeiro |
-| [**Eletro-posto**](https://allteck-infra.github.io/eletroposto/) | EV charging project · Rio de Janeiro |
 
 ### Founders
 **Ellison Diniz Castro** · Co-founder & CEO · [LinkedIn](https://www.linkedin.com/in/elisondiniz/) · [GitHub](https://github.com/Elisondiniz)<br>
